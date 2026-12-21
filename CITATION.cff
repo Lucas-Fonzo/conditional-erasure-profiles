@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository and include the commit used."
+title: "Conditional erasure profiles of small stabilizer codes"
+authors:
+  - family-names: Fonzo
+    given-names: Lucas
+repository-code: "https://github.com/Lucas-Fonzo/conditional-erasure-profiles"
+type: software

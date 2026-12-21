@@ -1,0 +1,187 @@
+{
+  "revision": "0dff1fd32da4a9a0e3c6cff8a0d00bb0445c6e25",
+  "files": {
+    "5": {
+      "classes": 36,
+      "d3": 1,
+      "groups": 1,
+      "ties": [],
+      "splits": [],
+      "mass": 782595,
+      "sha256": "c905dc1a7366a9c4d20cc011d37a61a0b037e2f7f42619f3fac581a00873feab"
+    },
+    "6": {
+      "classes": 115,
+      "d3": 2,
+      "groups": 2,
+      "ties": [],
+      "splits": [],
+      "mass": 103378275,
+      "sha256": "a331ff3997d9abcf8a458d25c215849377d739125ebc90114b577948d09879bc"
+    },
+    "7": {
+      "classes": 448,
+      "d3": 19,
+      "groups": 18,
+      "ties": [
+        [
+          20,
+          155
+        ]
+      ],
+      "splits": [],
+      "mass": 26883274275,
+      "sha256": "9c56b221c1c6e8cc27078f1bbfc3a5a27e517823bfb6572038a8a63095f7c09c"
+    },
+    "8": {
+      "classes": 2371,
+      "d3": 178,
+      "groups": 163,
+      "ties": [
+        [
+          40,
+          409
+        ],
+        [
+          469,
+          589,
+          1751
+        ],
+        [
+          787,
+          1121,
+          1163
+        ],
+        [
+          800,
+          1150
+        ],
+        [
+          809,
+          928
+        ],
+        [
+          810,
+          925,
+          926
+        ],
+        [
+          1090,
+          1094,
+          1198,
+          1202,
+          1204
+        ],
+        [
+          1119,
+          1201
+        ],
+        [
+          1420,
+          1436
+        ]
+      ],
+      "splits": [
+        [
+          787,
+          1121,
+          1163
+        ],
+        [
+          809,
+          928
+        ],
+        [
+          810,
+          925,
+          926
+        ],
+        [
+          1090,
+          1094,
+          1198,
+          1202,
+          1204
+        ],
+        [
+          1119,
+          1201
+        ],
+        [
+          1420,
+          1436
+        ]
+      ],
+      "mass": 13872404563875,
+      "sha256": "f0e3e0ada44812e1c7d9b80d952f530b50108dd63c463ff80af8d6634d405d5d"
+    }
+  },
+  "matches": {
+    "B": {
+      "index": 810,
+      "uuid": "7e2a0220-478b-4648-a06c-6af770313fd2",
+      "generators": [
+        "XIIIIIZZ",
+        "XIIXZIII",
+        "IXXIZIZI",
+        "IZZIIXIZ",
+        "ZZIZIIXI",
+        "YIIYIZIX",
+        "ZIYIXIIY"
+      ],
+      "destination": [
+        4,
+        7,
+        5,
+        1,
+        0,
+        2,
+        6,
+        3
+      ],
+      "images_IXZY": [
+        "IZXY",
+        "IZYX",
+        "IYXZ",
+        "IYXZ",
+        "IZXY",
+        "IXYZ",
+        "IYZX",
+        "IZXY"
+      ]
+    },
+    "A": {
+      "index": 926,
+      "uuid": "bc130daf-e7e8-48d5-8067-07353056cc66",
+      "generators": [
+        "IXIIIZZI",
+        "IIXIZZII",
+        "IIIXZIZZ",
+        "IZZIIXIZ",
+        "ZIIIXXXI",
+        "ZIXZIIIX",
+        "XIZZXIZI"
+      ],
+      "destination": [
+        4,
+        1,
+        3,
+        6,
+        0,
+        7,
+        5,
+        2
+      ],
+      "images_IXZY": [
+        "IZXY",
+        "IXZY",
+        "IYXZ",
+        "IYZX",
+        "IZXY",
+        "IZYX",
+        "IYZX",
+        "IYXZ"
+      ]
+    }
+  }
+}

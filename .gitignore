@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+codes_n_*_k_1.json
+conditional-erasure*.png
+guia*

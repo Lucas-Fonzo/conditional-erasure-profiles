@@ -1,0 +1,24 @@
+name: Verify
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the tables and worked example
+        run: python -m unittest discover -s tests -v
+      - name: Verify catalogue hashes and regenerate the classification audit
+        run: |
+          python fetch_cv.py
+          python audit_cv.py
+          git diff --exit-code -- cv-results.json
+      - name: Cross-check by enumerating commuting Paulis
+        run: python verify_cv.py
